@@ -1,5 +1,5 @@
 # What can I do?
-* [Mute/Deafen]() 😶 
+* [Mute/Deafen](https://github.com/Rickert41/Discord-Bot/wiki/Mute-&-Deafen) 😶 
 * [Memes, cats and nature]() 😼 
 * [Get your facts]() 📚 
 * [Testing commands]() 🧪 
